@@ -46,7 +46,6 @@ The lsm9ds1s are located at AC2 and AC4. Note that the accel/gyro are left-hande
 
 ![image](https://github.com/AerospaceNU/stm32-avionics/assets/29715865/d0eae73b-a7aa-42fa-8ca7-57f1e81b79b1)
 
-![fcb_v2_coordinate_system drawio](https://github.com/AerospaceNU/stm32-avionics/assets/29715865/603f5e9b-e764-44a5-94f7-29df6bae6b9d)
 
 
 
